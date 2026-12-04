@@ -191,7 +191,7 @@ const SPACEX=[
  {id:"2127871789552501168",d:"2026-12-01",a:"truell",
   q:"Grok Bot can now listen to push notifications, just like a person. (Quoting: “Grok Bot now acts as soon as an event happens… instead of checking your apps on a schedule.”)",
   why:"Steady upgrades to Grok Bot are how the agents business tries to turn users into paying subscribers. Product news only; no user or revenue numbers.",
-  badge:"part",part:"Agents revenue line (agents_r1, agents_g1 growth); feature releases are not a separate slider."},
+  badge:"part",part:"Agents revenue line (agents_r1 US$0.5bn starting revenue, agents_g1 60% growth, agents_p 25% chance); feature releases are not a separate slider."},
  {id:"2125797463047258119",d:"2026-11-26",a:"elon",
   q:"Every child in America will receive two SpaceX shares, one from the company and one from me personally",
   why:"If the company issues a new share to every US child, the share count rises a little (roughly 0.5% if about 70 million children each get one), so each existing share is worth slightly less. No terms, dates or filing yet: an announcement on X, not a confirmed plan.",
