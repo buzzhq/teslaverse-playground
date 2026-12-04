@@ -17,6 +17,18 @@ const A={
 };
 // badge: "in" | "part" | "not"
 const TESLA=[
+ {id:"2128654467323343233",d:"2026-12-03",a:"elon",
+  q:"(Reposting @Tesla at the shareholder meeting:) “There are now over 1,000 Cybercabs in Texas. And our entire fleet has driven over 10 million autonomous miles. Robotaxi brings freedom to travel for everyone in 8 cities today: Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa, Orlando.”",
+  why:"Tesla’s first official fleet number: 1,000+ Cybercabs in Texas alone, plus 10 million autonomous miles and 8 cities. It shows the robotaxi business is scaling, though Tesla still gives no robotaxi revenue.",
+  badge:"part",part:"Robotaxi base scenario already starts with a 1,000-car fleet (fleet1 1,000) and probabilities 45/40/15%; the official count is consistent, so no slider changed. Fact list updated.",url:"https://x.com/Tesla/status/2128604219531989330"},
+ {id:"2128597342056014012",d:"2026-12-03",a:"elon",
+  q:"Tesla shareholder meeting underway! (During the meeting @Tesla posted: “1.7 million customers who’ve paid for or are subscribed to FSD Supervised”; “Semi Factory has started deliveries w/ long-term goal of 50K/year”; “Megafactory Texas builds 200 Megapack 3s/week (~50 GWh/yr)”; “10 million Teslas built”.)",
+  why:"Hard numbers from Tesla itself. 1.7m FSD customers matches the 1.74m in the Q3 update. Semi deliveries have started. The Texas Megapack line alone could make about as much storage a year (~50 GWh) as Tesla deployed in all of 2025 (46.7 GWh). Shareholders also re-elected Musk, Denholm and Straubel (reported).",
+  badge:"part",part:"FSD customers (fsd.paidCustomers 1.74m, fsdG1 25%) and energy growth (enG1 12% from 46.7 GWh in 2025). Semi is not a separate slider."},
+ {id:"2128219601066701168",d:"2026-12-02",a:"ashok",
+  q:"With a far greater than human safety record! (Quoting @robotaxi: “Over 10 million autonomous miles”)",
+  why:"10 million autonomous miles is a real milestone. ‘Far greater than human safety’ is Tesla’s claim; it has not published the crash data to check it, and regulators will want that before wider unsupervised use.",
+  badge:"part",part:"Robotaxi probabilities (pBear/Base/Bull 45/40/15%); safety record is not a slider."},
  {id:"2124294755316310346",d:"2026-11-22",a:"elon",
   q:"Tesla FSD V15 is a banger release! Completely new architecture that deserves being called “super” intelligence, as it drives better than human intelligence. (Quoting the v15 release notes: an upgraded vision encoder shared between FSD, Robotaxi and Optimus.)",
   why:"One shared AI model for cars, robotaxis and Optimus means each improvement can lift all three. ‘Better than human’ is Musk’s claim, not a measured result.",
@@ -168,6 +180,18 @@ const TESLA=[
 ];
 
 const SPACEX=[
+ {id:"2127756128683704510",d:"2026-12-01",a:"nicolls",
+  q:"Developing the first @SpaceX Starmind computers in partnership with @nvidia (Quoting @nvidia: “Announcing the NVIDIA Space Computing platform, featuring NVIDIA Kyber Galaxy infrastructure codesigned with @SpaceX.”)",
+  why:"SpaceX and Nvidia are co-designing computers for orbit — the first concrete step toward the ‘compute in space’ idea. No price, timeline or customers yet, so it is an option, not revenue.",
+  badge:"not",part:"No orbital-compute line; nearest is the compute rental line (compute_r US$22.64bn/yr, compute_g1 20%)."},
+ {id:"2127108500866126131",d:"2026-11-29",a:"elon",
+  q:"Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️ This will provide almost a gigawatt of additional power.",
+  why:"Power is the bottleneck for AI compute. Almost 1 GW more for Colossus 2 is big next to the 1.7 GW of compute SpaceX reported for Q3, which supports compute rental and Grok growth.",
+  badge:"part",part:"Compute rental growth (compute_g1 20%, margin compute_m 15%); power capacity itself is not a slider. Possible slider move: a higher compute_g1 if you think the extra power is filled quickly."},
+ {id:"2127871789552501168",d:"2026-12-01",a:"truell",
+  q:"Grok Bot can now listen to push notifications, just like a person. (Quoting: “Grok Bot now acts as soon as an event happens… instead of checking your apps on a schedule.”)",
+  why:"Steady upgrades to Grok Bot are how the agents business tries to turn users into paying subscribers. Product news only; no user or revenue numbers.",
+  badge:"part",part:"Agents revenue line (agents_r1, agents_g1 growth); feature releases are not a separate slider."},
  {id:"2125797463047258119",d:"2026-11-26",a:"elon",
   q:"Every child in America will receive two SpaceX shares, one from the company and one from me personally",
   why:"If the company issues a new share to every US child, the share count rises a little (roughly 0.5% if about 70 million children each get one), so each existing share is worth slightly less. No terms, dates or filing yet: an announcement on X, not a confirmed plan.",
@@ -362,6 +386,18 @@ const SPACEX=[
 ];
 
 const NVIDIA=[
+ {id:"2127787937102450847",d:"2026-12-01",a:"bryan",
+  q:"Very excited about Nemotron 4: much smarter, much faster. 💚 N4Super coming first. (@nvidia at GTC D.C.: “supporting long-running coding agents that work for days — and soon, weeks.”)",
+  why:"Free, open Nvidia models make it easier for companies to build AI agents on Nvidia hardware — part of the software moat that keeps customers on CUDA.",
+  badge:"part",part:"Data-centre growth (dcG1 15%); software is not a separate line."},
+ {id:"2127750710158614702",d:"2026-12-01",a:"nvidia",
+  q:"NVIDIA and partners plan to produce up to $500 billion in U.S. computing infrastructure and introduce skills training, contributing to a broader buildout to support 300,000+ U.S. manufacturing jobs.",
+  why:"More US manufacturing lowers the risk of relying only on Taiwan and helps Nvidia with Washington, but ‘up to $500bn’ is a plan with partners, not Nvidia revenue.",
+  badge:"not",part:"No location/supply-chain risk slider; nearest are CoWoS supply (cowos0, cowosG) and nvDisc 10%."},
+ {id:"2124865437003317446",d:"2026-11-23",a:"nvidia",
+  q:"(Reposting @nvidianewsroom:) “NVIDIA Board reinstates Jensen Huang as President, CEO and Board Director.”",
+  why:"Jensen is back as CEO about ten days after leaving, which removes the biggest leadership doubt. But X news reports say Congress is now questioning him about Nvidia chips reaching China, so governance and export-control risk has not gone away.",
+  badge:"not",part:"No management or key-person slider; nearest levers are nvDisc 10%, dcG1 15% and nvM 40%. Possible slider move: keep a slightly higher nvDisc if you think the China probe could hurt sales.",url:"https://x.com/nvidianewsroom/status/2124865060397019480"},
  {id:"2122726005219737649",d:"2026-11-17",a:"jensen",
   q:"I did not live up to the standards expected of everyone at NVIDIA, and I have made serious mistakes in my personal life… I am committed to cooperating with the Board’s independent investigation… If the Board of Directors decides that my return is in the best interest of our shareholders… I would be honored to answer these calls and return as CEO.",
   why:"Jensen confirms a board investigation and openly offers to come back as CEO. Leadership is now uncertain either way — a governance and key-person risk rather than a change in chip demand.",

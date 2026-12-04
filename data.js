@@ -39,7 +39,8 @@ window.TV_DATA = {
   robotaxiFacts: [
     "About 2.4m cumulative paid robotaxi miles by end Q2 2026 (Tesla Q2 2026 update).",
     "Unsupervised rides in 6 cities: Austin, Dallas, Houston, Miami, Orlando, Tampa. Bay Area still uses a safety driver.",
-    "Community count 7 Oct 2026: ~1,111 vehicles (409 unsupervised + 702 supervised). Tesla discloses no fleet size or robotaxi revenue.",
+    "Tesla, 3 Dec 2026 shareholder meeting: over 1,000 Cybercabs in Texas, over 10 million autonomous miles across the fleet, robotaxi open to everyone in 8 cities (Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa, Orlando). Still no robotaxi revenue disclosed.",
+    "Community count 7 Oct 2026: ~1,111 vehicles (409 unsupervised + 702 supervised).",
     "Waymo: 4,000+ driverless cars, ~500,000 paid rides a week (robotaxireport.com, Oct 2026)."
   ],
   quarters: ["Q1 23","Q2 23","Q3 23","Q4 23","Q1 24","Q2 24","Q3 24","Q4 24","Q1 25","Q2 25","Q3 25","Q4 25","Q1 26","Q2 26","Q3 26"],
@@ -76,6 +77,7 @@ window.TV_DATA = {
     ["Optimus: no price, orders or release date; Fremont line designed for 1m/yr, Texas 10m/yr long-term","Pogwire (14 Oct 2026)","https://pogwire.com/tech/tesla-optimus-price-release-date"],
     ["Optimus target price ~US$20-30k (Musk); analysts expect US$50-100k initially","WebProNews","https://www.webpronews.com/teslas-optimus-bet-from-factory-line-overhaul-to-2027-sales-target/"],
     ["Competitors: Unitree ~5,500 humanoids shipped in 2025, G1 from US$13,500; Agility Digit, Figure 03 at BMW, Boston Dynamics Atlas","Pheonix Research / marketupdate.ai","https://www.pheonixresearch.com/semiconductors-electronics/robotics-intelligent-automation/article/walking-was-the-easy-part-why-the-humanoid-robot-market-is-now-a-cost-per-part-business/"],
+    ["Shareholder meeting 3 Dec 2026: 1,000+ Cybercabs in Texas, 10m+ autonomous miles, 8 robotaxi cities, 1.7m FSD customers, Semi deliveries started, Megafactory Texas ~50 GWh/yr","Tesla on X","https://x.com/Tesla/status/2128604219531989330"],
     ["Robotaxi fleet counts, Waymo 4,000+ cars","Robotaxi Report / AI Shift News","https://robotaxireport.com/data/how-many-robotaxis-are-on-the-road/"]
   ],
   // Self-check targets. v4 Sheet (balance sheet 30 Jun 2026, 3.540bn shares) gave cars 25.17, energy 8.69, robotaxi 6.78, cash 9.66, four = 50.30, all six = 58.60.

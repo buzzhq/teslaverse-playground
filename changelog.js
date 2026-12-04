@@ -1,5 +1,11 @@
 // Version history: old vs new values and why. Newest first. Add an entry whenever data or the model changes.
 window.TV_CHANGES=[
+ {v:"v6.18",date:"5 Dec 2026",title:"Key voices weekly refresh",rows:[
+  ["Tesla Key voices","-","+3 posts","Shareholder meeting: 1,000+ Cybercabs in Texas, 10m+ autonomous miles, robotaxi in 8 cities, 1.7m FSD customers, Semi deliveries started, Megafactory Texas ~50 GWh/yr (all per @Tesla)."],
+  ["SpaceX Key voices","-","+3 posts","Colossus 2 gets almost 1 GW more power from TVA (Musk), Starmind space computers co-designed with Nvidia (Nicolls), Grok Bot event triggers (Truell)."],
+  ["Nvidia Key voices","-","+3 posts","Board reinstates Jensen Huang as CEO (23 Nov), Nemotron 4 open models, up to US$500bn US manufacturing plan with partners."],
+  ["Robotaxi facts list","Community count only; ‘Tesla discloses no fleet size’","Tesla’s official 3 Dec numbers added","Fact text and source only. No slider starter values changed (FSD 1.7m matches 1.74m; fleet1 base 1,000 is consistent). Possible moves for you: compute_g1 20% for Colossus 2 power; nvDisc 10% for the China probe."]
+ ]},
  {v:"v6.17",date:"28 Nov 2026",title:"Key voices weekly refresh",rows:[
   ["Tesla Key voices","-","+3 posts","FSD v15 rolling out (Tesla claims 25× better handling of safety-critical cases), one vision model shared by FSD, Robotaxi and Optimus, v15 needs less in-car compute (Ashok)."],
   ["SpaceX Key voices","-","+5 posts","Two SpaceX shares for every US child (announced on X, no filing yet), Colossus 3 in Arizona (US$50bn+ per @SpaceX), Starlink in 30 of 54 African countries, US$738m subsidies given up for free kits (reported), 32-hour Falcon 9 pad turnaround."],
