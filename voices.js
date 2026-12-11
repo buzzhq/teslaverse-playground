@@ -17,6 +17,14 @@ const A={
 };
 // badge: "in" | "part" | "not"
 const TESLA=[
+ {id:"2131067445020688892",d:"2026-12-10",a:"ashok",
+  q:"Venturing to Vice City 🏝️ (Quoting: “Cybercab is all yours, Miami. Book your ride in the Robotaxi app”)",
+  why:"Cybercab — the purpose-built car with no steering wheel — is now offered to the public in Miami, not just in Texas. That is the cheaper-to-run vehicle the robotaxi business case leans on. Still no ride or revenue numbers.",
+  badge:"part",part:"Robotaxi scenarios (fleet1 base 1,000 cars; probabilities pBear/Base/Bull 45/40/15%). Miami was already one of the 8 cities, so no slider changed."},
+ {id:"2130387112579182788",d:"2026-12-08",a:"elon",
+  q:"China really is incredible! We need to step up our game in America in many areas, solar being particularly critical. Tesla and SpaceX are building towards 100GW/year production capacity each. Still far below China, which has a~1500GW/year capacity.",
+  why:"A new, very large solar manufacturing goal for Tesla (100 GW a year). If real, it would add a big new energy product line. It is a target with no timeline, cost or factory details, so treat it as an option, not a forecast.",
+  badge:"part",part:"Energy growth (enG1 12% / enG2 6%) covers storage; solar manufacturing is not a separate line. Possible slider move: a higher enG1 only once Tesla gives factory details."},
  {id:"2128654467323343233",d:"2026-12-03",a:"elon",
   q:"(Reposting @Tesla at the shareholder meeting:) “There are now over 1,000 Cybercabs in Texas. And our entire fleet has driven over 10 million autonomous miles. Robotaxi brings freedom to travel for everyone in 8 cities today: Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa, Orlando.”",
   why:"Tesla’s first official fleet number: 1,000+ Cybercabs in Texas alone, plus 10 million autonomous miles and 8 cities. It shows the robotaxi business is scaling, though Tesla still gives no robotaxi revenue.",
@@ -180,6 +188,22 @@ const TESLA=[
 ];
 
 const SPACEX=[
+ {id:"2130100684318290370",d:"2026-12-08",a:"elon",
+  q:"Starship launches from Cape Canaveral for the first time next month (Quoting @SpaceX: “Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast”)",
+  why:"A second Starship launch site means more flights per year, which is what makes cheap Starlink V3 launches possible. The booster move is from SpaceX; ‘next month’ is Musk’s target date.",
+  badge:"part",part:"Starship progress (shipProg starts at 0%; higher values lift Starlink and Launch margins) and the Starship option (shipP 15% × US$300bn). Possible slider move: raise shipProg once the Florida launch actually happens."},
+ {id:"2129507934644396418",d:"2026-12-06",a:"elon",
+  q:"Colossus 2 will be ~double that number within ~30 days (Quoting: “Colossus 2 is the largest AI data center in the world. 1,246 MW of IT power… Source: Epoch AI”)",
+  why:"An outside estimate (Epoch AI) puts Colossus 2 at about 1.25 GW, the biggest AI data centre anywhere, and Musk says it will roughly double within a month. More power online means more compute to rent out and to train Grok.",
+  badge:"part",part:"Compute rental line (compute_r US$22.64bn/yr, compute_g1 20%, compute_m 15%); power capacity is not a slider. Possible slider move: higher compute_g1 if the doubling is confirmed."},
+ {id:"2129706654359036267",d:"2026-12-06",a:"elon",
+  q:"Be sure to claim your child’s account! Hoping to be able to distribute the first SpaceX shares within a week or so. Then another SpaceX share from me personally as soon as my lockup expires in June next year. (Quoting: “3 MILLION kids 530A | Trump Accts claimed in last 7 days.”)",
+  why:"The share gift is moving from promise to delivery. Musk also confirms his own lockup ends in June 2027 — the date he (and likely other insiders) can first sell or give away shares, which can weigh on the price around then.",
+  badge:"not",part:"The model uses a fixed share count and does not model new shares for the gift or lockup expiry."},
+ {id:"2131416110457389448",d:"2026-12-11",a:"elon",
+  q:"Grok Build (Quoting: “AMD slashes GPU diagnostic tool development from a month to about a week with Grok Build. Writes most of the code in just 2–3 days.”)",
+  why:"A big-name company (AMD) using Grok Build is a sign that xAI’s coding tools can win business customers. It is one customer story from a third-party account, with no contract size.",
+  badge:"part",part:"API & enterprise line, which includes Cursor (api_r US$3.71bn/yr, api_g1 30%); single customer wins are not a slider."},
  {id:"2127756128683704510",d:"2026-12-01",a:"nicolls",
   q:"Developing the first @SpaceX Starmind computers in partnership with @nvidia (Quoting @nvidia: “Announcing the NVIDIA Space Computing platform, featuring NVIDIA Kyber Galaxy infrastructure codesigned with @SpaceX.”)",
   why:"SpaceX and Nvidia are co-designing computers for orbit — the first concrete step toward the ‘compute in space’ idea. No price, timeline or customers yet, so it is an option, not revenue.",
@@ -386,6 +410,14 @@ const SPACEX=[
 ];
 
 const NVIDIA=[
+ {id:"2131205902640509080",d:"2026-12-11",a:"bryan",
+  q:"I was building AI with Jensen back in 2008. And I was at Baidu in 2014 working with Dario when he started in AI… NVIDIA does understand the complexities of AI systems. Trying to say NVIDIA is not a true AI company is just wrong.",
+  why:"Nvidia is pushing back on the idea that it is ‘just a chip supplier’ that AI labs could replace. Its own models and software are part of the reason customers stay. This is an opinion, not new data.",
+  badge:"part",part:"Long-run margin (nvM 40%) and data-centre growth (dcG1 15%); competition is not a separate slider."},
+ {id:"2127847797278048618",d:"2026-12-01",a:"nvidia",
+  q:"Our customers have already placed Vera Rubin in the hands of their customers and are in production today. #NVIDIAGTC",
+  why:"Nvidia says its next chip generation, Vera Rubin, is already running for end customers. A smooth Rubin ramp is key to keeping data-centre sales growing. No volume or revenue figures given.",
+  badge:"part",part:"Data-centre growth (dcG1 15% / dcG2 5%), capped by CoWoS supply (cowos0 90k wafers/month, cowosG 12%). No slider changed: no volumes disclosed."},
  {id:"2127787937102450847",d:"2026-12-01",a:"bryan",
   q:"Very excited about Nemotron 4: much smarter, much faster. 💚 N4Super coming first. (@nvidia at GTC D.C.: “supporting long-running coding agents that work for days — and soon, weeks.”)",
   why:"Free, open Nvidia models make it easier for companies to build AI agents on Nvidia hardware — part of the software moat that keeps customers on CUDA.",

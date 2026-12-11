@@ -1,5 +1,11 @@
 // Version history: old vs new values and why. Newest first. Add an entry whenever data or the model changes.
 window.TV_CHANGES=[
+ {v:"v6.19",date:"12 Dec 2026",title:"Key voices weekly refresh",rows:[
+  ["Tesla Key voices","-","+2 posts","Cybercab open to the public in Miami (Ashok); Musk says Tesla is building toward 100 GW/yr of solar production (a target)."],
+  ["SpaceX Key voices","-","+4 posts","First Starship launch from Florida targeted next month (booster heading to the Space Coast); Colossus 2 ~1.25 GW (Epoch AI) and Musk says ~double in 30 days; first kids’ SpaceX shares and Musk’s lockup ending June 2027; AMD uses Grok Build."],
+  ["Nvidia Key voices","-","+2 posts","Vera Rubin in production with customers (Nvidia, GTC D.C.); Catanzaro says Nvidia is a true AI company."],
+  ["Model totals","-","Unchanged","No hard new numbers to change starter sliders. Possible moves noted on cards: shipProg after the first Florida Starship launch, compute_g1 if Colossus 2 doubling is confirmed, enG1 if Tesla details the solar plan."]
+ ]},
  {v:"v6.18",date:"5 Dec 2026",title:"Key voices weekly refresh",rows:[
   ["Tesla Key voices","-","+3 posts","Shareholder meeting: 1,000+ Cybercabs in Texas, 10m+ autonomous miles, robotaxi in 8 cities, 1.7m FSD customers, Semi deliveries started, Megafactory Texas ~50 GWh/yr (all per @Tesla)."],
   ["SpaceX Key voices","-","+3 posts","Colossus 2 gets almost 1 GW more power from TVA (Musk), Starmind space computers co-designed with Nvidia (Nicolls), Grok Bot event triggers (Truell)."],
