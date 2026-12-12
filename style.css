@@ -160,3 +160,33 @@ details.vic-all summary{cursor:pointer;font-weight:700;color:var(--b);list-style
 details.vic-all summary::-webkit-details-marker{display:none}
 @media(min-width:700px){.vic-tiles{grid-template-columns:repeat(4,1fr)}.vic-chart-s{height:250px}}
 @media(max-width:420px){.vic-gb{grid-template-columns:1fr}}
+
+/* Value map (Tesla | joint | SpaceX) */
+.vm-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.vm-z{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#0d1117}.vm-z h3{margin:0 0 6px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:1.05rem}
+.vm-tz{border-top:4px solid var(--ac)}.vm-tz h3{color:#ff7b8f}.vm-sz{border-top:4px solid var(--b)}.vm-sz h3{color:var(--b)}
+.vm-jz{border:2px dashed #a371f7;background:linear-gradient(180deg,rgba(163,113,247,.14),rgba(163,113,247,.04));box-shadow:0 0 22px rgba(163,113,247,.15)}.vm-jz h3{color:#d2a8ff}
+.vm-zv{font-size:.8rem;font-weight:600;color:var(--tx)}
+.vm-stack{display:flex;height:20px;border-radius:6px;overflow:hidden;margin:4px 0 4px}.vm-stack i{font-style:normal;font-size:.7rem;font-weight:700;color:#0d1117;display:flex;align-items:center;justify-content:center}
+.vm-core{background:#3fb950;color:#0d1117}.vm-growth{background:#d29922;color:#0d1117}.vm-option{background:#8b949e;color:#0d1117}
+.vm-leg{font-size:.7rem;color:var(--mu);margin-bottom:8px;line-height:1.9}.vm-leg .vm-tag{margin:0 4px 0 6px}.vm-leg .vm-tag:first-child{margin-left:0}
+.vm-tag{font-size:.65rem;font-weight:700;border-radius:4px;padding:1px 6px;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.vm-b{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:8px 0;background:var(--card);transition:opacity .15s,box-shadow .15s}
+.vm-bh{display:flex;justify-content:space-between;align-items:center;gap:8px}.vm-bn{font-weight:700}
+.vm-bar{height:8px;background:#21262d;border-radius:4px;margin:6px 0 4px;overflow:hidden}.vm-bar i{display:block;height:100%;border-radius:4px}
+.vm-b[data-tag=core] .vm-bar i{background:#3fb950}.vm-b[data-tag=growth] .vm-bar i{background:#d29922}.vm-b[data-tag=option] .vm-bar i{background:#8b949e}
+.vm-b[data-tag=option]{border-style:dashed}
+.vm-bv{font-size:.85rem}.vm-mu{color:var(--mu)}.vm-bd{font-size:.78rem;color:var(--mu);margin-top:3px}
+.vm-bj{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px;min-height:0}.vm-bj:empty{display:none}
+.vm-n{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#a371f7;color:#0d1117;font-size:.72rem;font-weight:800;cursor:pointer}.vm-n.big{width:24px;height:24px;font-size:.82rem;flex:none}
+.vm-j{border:1px solid #a371f766;border-radius:8px;padding:8px 10px;margin:8px 0;background:rgba(13,17,23,.7);cursor:pointer;transition:opacity .15s,box-shadow .15s}
+.vm-jh{display:flex;align-items:center;gap:8px}.vm-jn{font-weight:700;flex:1;font-size:.92rem}
+.vm-st{font-size:.68rem;font-weight:700;border-radius:999px;padding:2px 9px;white-space:nowrap}
+.vm-live{}.vm-st.vm-live{background:rgba(63,185,80,.18);color:#3fb950}.vm-st.vm-ann{background:rgba(210,153,34,.18);color:#e3b341}.vm-st.vm-spec{background:rgba(248,81,73,.15);color:#ff7b72}
+.vm-st.vm-live::before{content:"● "}.vm-st.vm-ann::before{content:"◐ "}.vm-st.vm-spec::before{content:"○ "}
+.vm-jl{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:6px 0 2px}.vm-lk{font-size:.7rem;border-radius:4px;padding:1px 6px;border:1px solid var(--line)}
+.vm-lk.t{border-color:var(--ac);color:#ff7b8f}.vm-lk.s{border-color:var(--b);color:var(--b)}.vm-lk:not(.t):not(.s){color:#d2a8ff;border-color:#a371f7}.vm-arr{color:#d2a8ff}
+.vm-jd{font-size:.8rem;color:var(--tx);margin:4px 0}.vm-src{font-size:.75rem;display:flex;flex-direction:column;gap:2px}.vm-src a{color:var(--b);word-break:break-word}
+.vm-hl .vm-b:not(.hl),.vm-hl .vm-j:not(.hl){opacity:.35}.vm-b.hl{box-shadow:0 0 0 2px #a371f7}.vm-j.hl{box-shadow:0 0 0 2px #a371f7}
+@media(min-width:900px){.vm-grid{grid-template-columns:1fr 1.25fr 1fr;align-items:start}.vm-jz{margin:0 -4px}}
+

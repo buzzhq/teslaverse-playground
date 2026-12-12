@@ -1,5 +1,11 @@
 // Version history: old vs new values and why. Newest first. Add an entry whenever data or the model changes.
 window.TV_CHANGES=[
+ {v:"v6.20",date:"12 Dec 2026",title:"Value map: Tesla, joint links, SpaceX",rows:[
+  ["Tesla vs SpaceX tab","One page","Two sub-tabs: Side by side, Value map","New route #compare/valuemap. Tesla blocks on the left, SpaceX (incl. xAI) on the right, joint links in the middle; stacks Tesla, joint, SpaceX on a phone."],
+  ["Value shares","-","From the models at starter settings","Tesla US$60.43 a share split cars/energy/cash/FSD/robotaxi/Optimus; SpaceX US$28.11 split Starlink/launch/xAI/Starship/net cash. Core, Growth, Option tags are our own judgement."],
+  ["Joint links","Scattered in facts lists","8 sourced links with status","Live: Grok in cars, Grok in Optimus (Musk's word), Megapacks to xAI, Tesla's small SpaceX stake. Announced: Starlink in Teslas, Terafab, merger talks. Speculative: Optimus to Mars. Not added to either model."],
+  ["Model totals","-","Unchanged","No slider or starter values changed."]
+ ]},
  {v:"v6.19",date:"12 Dec 2026",title:"Key voices weekly refresh",rows:[
   ["Tesla Key voices","-","+2 posts","Cybercab open to the public in Miami (Ashok); Musk says Tesla is building toward 100 GW/yr of solar production (a target)."],
   ["SpaceX Key voices","-","+4 posts","First Starship launch from Florida targeted next month (booster heading to the Space Coast); Colossus 2 ~1.25 GW (Epoch AI) and Musk says ~double in 30 days; first kids’ SpaceX shares and Musk’s lockup ending June 2027; AMD uses Grok Build."],
