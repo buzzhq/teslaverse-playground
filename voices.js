@@ -17,6 +17,18 @@ const A={
 };
 // badge: "in" | "part" | "not"
 const TESLA=[
+ {id:"2133699885652447513",d:"2026-12-17",a:"elon",
+  q:"Congratulations, Tesla Megapack team! (Quoting: “We produced our 30,000th Megapack 2 XL out of Megafactory California last week. In 4 years, that's over 117 GWh of energy storage”)",
+  why:"A concrete factory milestone at Lathrop — 30,000 Megapack 2 XL units and over 117 GWh cumulative in four years shows Tesla Energy is scaling at real industrial volume. Cumulative milestone rather than new quarterly revenue or margin.",
+  badge:"part",part:"Energy growth (enG1 12% / enG2 6%) and margin (enM 12%) start from 46.7 GWh in 2025 (36.0 GWh Q1–Q3 2026); no quarterly filing change, so no slider moved."},
+ {id:"2132871227039416589",d:"2026-12-15",a:"elon",
+  q:"Thank you to the European Union member countries who voted overwhelmingly to approve Tesla supervised FSD in Europe (called Assisted Driving there)! (Quoting: “EU countries have voted to approve Assisted Driving across the continent 🇪🇺”)",
+  why:"Clearing EU-wide approval for supervised FSD opens a huge pool of existing European Tesla owners to high-margin software subscriptions (US$99/mo in the US). Take-rates and European pricing are not yet disclosed.",
+  badge:"part",part:"FSD software growth (fsdG1 25% yrs 1–5, fsdG2 10% yrs 6–10; starter 1.74m paid customers, fsdPrice US$99/mo, fsdM 60%). Possible slider move: raise fsdG1 once European rollout and paid subscriber additions show up in quarterly results."},
+ {id:"2132279060260642980",d:"2026-12-14",a:"elon",
+  q:"Cybercab V1 is just an extreme optimization of fully-loaded cost per mile. All cars produced with AI4 are capable of being a Robotaxi.",
+  why:"Restates Tesla’s two-track robotaxi plan: Cybercab lowers cost per mile, while existing AI4 customer cars could supply fleet scale faster than Cybercab factory ramp alone. Still a capability claim, not yet unsupervised rides on customer cars.",
+  badge:"part",part:"Robotaxi scenarios (fleetBase 250k, fleetBull 2m; margins mBase 20%, mBull 30%; probabilities 45/40/15%). Possible slider move: higher fleetBase or mBase only once unsupervised AI4 customer-fleet rides are proven."},
  {id:"2131067445020688892",d:"2026-12-10",a:"ashok",
   q:"Venturing to Vice City 🏝️ (Quoting: “Cybercab is all yours, Miami. Book your ride in the Robotaxi app”)",
   why:"Cybercab — the purpose-built car with no steering wheel — is now offered to the public in Miami, not just in Texas. That is the cheaper-to-run vehicle the robotaxi business case leans on. Still no ride or revenue numbers.",
@@ -188,6 +200,26 @@ const TESLA=[
 ];
 
 const SPACEX=[
+ {id:"2133743338071212488",d:"2026-12-18",a:"elon",
+  q:"Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model. Grok 1.8T, which is looped and has much improved data, finishes training next week, then moves to RL and releases in about 3 or 4 weeks as Grok 4.9… Grok 3.6T (looped) starts training on Christmas Eve. I would be surprised if it is not frontier competitive.",
+  why:"Candidly admits Grok 4.8 is still behind leading models, while laying out a fast release cadence (4.8 next week, 4.9 in 3–4 weeks, 3.6T starting Dec 24). Model quality directly drives Grok subscriptions, API sales, and the payoff on xAI’s massive compute spend.",
+  badge:"part",part:"xAI Grok subs (subs_r US$1.68bn/yr, subs_g1 25%) and API/enterprise (api_r US$3.71bn/yr, api_g1 30%). Possible slider move: lift subs_g1 or api_g1 only if Grok 4.9 or 3.6T closes the frontier gap and drives revenue."},
+ {id:"2133743674165182500",d:"2026-12-18",a:"elon",
+  q:"Starship Super Heavy on the new launchpad at the Cape in Florida (Quoting: “Super Heavy Booster 24 on the launch mount at pad 39A at NASA’s Kennedy Space Center in Florida”)",
+  why:"Physical follow-through on last week’s update: Booster 24 is now mounted on Pad 39A in Florida. A working East Coast pad is what unlocks high-cadence Starship launches for Starlink V3. Still pre-launch.",
+  badge:"part",part:"Starship progress (shipProg 0%, lifting Starlink and Launch margins and V3 growth as it rises) and Starship option (shipP 15% × US$300bn). Possible slider move: raise shipProg once the first Florida launch succeeds."},
+ {id:"2133230161286049800",d:"2026-12-16",a:"elon",
+  q:"Agents will drive communication bandwidth requirements up by >1000X. Bodes well for Starlink. (Quoting Anthropic Institute report on 500x growth in AI agent work hours)",
+  why:"Pitches AI agents as a structural long-term tailwind for global bandwidth and Starlink demand. It is a thesis rather than near-term revenue, since most agent traffic today runs over fibre inside data centres.",
+  badge:"part",part:"Starlink growth sliders (subG1 20%, avG1/govG1/d2cG1 16.4%); AI-agent bandwidth demand is not a separate line."},
+ {id:"2132511019897676026",d:"2026-12-14",a:"nicolls",
+  q:"Mini2 is shipping! Thanks to those that preordered. (Quoting a customer receiving Starlink Mini 2 with removable battery)",
+  why:"Hardware milestone: Starlink Mini 2 (with an integrated removable battery and tougher IP67 build) is now reaching customers. Portable dishes broaden consumer and travel adoption, though unit volumes and ARPU impact are not disclosed.",
+  badge:"part",part:"Starlink consumer growth (subG1 20% yrs 1–5, arpuChg -3%/yr; starter 13.6m subs at US$69/mo). No volume numbers to change sliders."},
+ {id:"2131497072415199668",d:"2026-12-11",a:"elon",
+  q:"If SpaceX only achieved 80% growth, that would be a disappointment (Replying to a post noting the $SPCX bull case needs ~80%/yr revenue growth for 6 years to reach $3.5T)",
+  why:"Shows how aggressive Musk’s internal growth bar is compared with standard valuation assumptions (our starter model grows Starlink ~20%, Launch 6%, Compute 20%). Treat as an aspirational target, not guidance.",
+  badge:"not",part:"Starter model assumes much slower growth (subG1 20%, launchG 6%, compute_g1 20%, api_g1 30%). Never change sliders on a target alone."},
  {id:"2130100684318290370",d:"2026-12-08",a:"elon",
   q:"Starship launches from Cape Canaveral for the first time next month (Quoting @SpaceX: “Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast”)",
   why:"A second Starship launch site means more flights per year, which is what makes cheap Starlink V3 launches possible. The booster move is from SpaceX; ‘next month’ is Musk’s target date.",
@@ -410,6 +442,14 @@ const SPACEX=[
 ];
 
 const NVIDIA=[
+ {id:"2133634176046014569",d:"2026-12-17",a:"nvidia",
+  q:"Intelligence is for everyone to build on. Trained on NVIDIA Nemotron 4 base models, @MistralAI's two new NemoChonk models are among the best open AI models in their weight classes, with one even capable of running right on your desk on an NVIDIA DGX Spark.",
+  why:"Shows external labs (Mistral) building on Nvidia’s own Nemotron 4 base models and targeting desktop Nvidia hardware (DGX Spark). Strengthens Nvidia’s software and ecosystem moat beyond data-centre GPUs, though with no new revenue or supply figures.",
+  badge:"part",part:"Long-run margin (nvM 40%) and edge/other growth (edgeG 8%); open-model ecosystem moat is not a separate slider."},
+ {id:"2133227296266011013",d:"2026-12-16",a:"bryan",
+  q:"AI is becoming the foundation of everything. Open models must be strong and diverse in order to preserve a diverse and robust economy. Without open models, a few people will decide who gets to build what, which is very dangerous. (Quoting open letter opposing the TRACE Act)",
+  why:"Flags regulatory risk to open-weight AI models — a segment that fuels broad enterprise GPU demand outside a handful of closed frontier labs. Policy stance rather than a financial change.",
+  badge:"not",part:"Regulatory risk to open-model AI demand is not a separate slider; if enacted, it would flow through dcG1 (15%) or nvDisc (10%)."},
  {id:"2131205902640509080",d:"2026-12-11",a:"bryan",
   q:"I was building AI with Jensen back in 2008. And I was at Baidu in 2014 working with Dario when he started in AI… NVIDIA does understand the complexities of AI systems. Trying to say NVIDIA is not a true AI company is just wrong.",
   why:"Nvidia is pushing back on the idea that it is ‘just a chip supplier’ that AI labs could replace. Its own models and software are part of the reason customers stay. This is an opinion, not new data.",

@@ -1,5 +1,11 @@
 // Version history: old vs new values and why. Newest first. Add an entry whenever data or the model changes.
 window.TV_CHANGES=[
+ {v:"v6.21",date:"19 Dec 2026",title:"Key voices weekly refresh",rows:[
+  ["Tesla Key voices","-","+3 posts","EU countries voted to approve Tesla supervised FSD across Europe; Megafactory California hit 30,000 Megapack 2 XL (>117 GWh in 4 yrs); Musk on Cybercab cost/mile and AI4 robotaxi capability."],
+  ["SpaceX Key voices","-","+5 posts","Grok roadmap (4.8 next week, 4.9 in 3–4 weeks, 3.6T training Dec 24); Booster 24 mounted on Pad 39A in Florida; Starlink Mini 2 shipping (Nicolls); Musk on AI-agent bandwidth demand for Starlink and >80% growth target."],
+  ["Nvidia Key voices","-","+2 posts","Mistral NemoChonk models trained on Nemotron 4 / running on DGX Spark (Nvidia); Catanzaro warns TRACE Act threatens open models."],
+  ["Model totals","-","Unchanged","No hard new quarterly numbers to change starter sliders. Possible moves noted on cards: fsdG1 after EU FSD rollout/subs, shipProg after the first Florida Starship launch, subs_g1/api_g1 if Grok 4.9/3.6T drives revenue."]
+ ]},
  {v:"v6.20",date:"12 Dec 2026",title:"Value map: Tesla, joint links, SpaceX",rows:[
   ["Tesla vs SpaceX tab","One page","Two sub-tabs: Side by side, Value map","New route #compare/valuemap. Tesla blocks on the left, SpaceX (incl. xAI) on the right, joint links in the middle; stacks Tesla, joint, SpaceX on a phone."],
   ["Value shares","-","From the models at starter settings","Tesla US$60.43 a share split cars/energy/cash/FSD/robotaxi/Optimus; SpaceX US$28.11 split Starlink/launch/xAI/Starship/net cash. Core, Growth, Option tags are our own judgement."],
