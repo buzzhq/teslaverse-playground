@@ -1,5 +1,11 @@
 // Version history: old vs new values and why. Newest first. Add an entry whenever data or the model changes.
 window.TV_CHANGES=[
+ {v:"v6.22",date:"26 Dec 2026",title:"Key voices weekly refresh",rows:[
+  ["Tesla Key voices","-","+3 posts","First Cybercab delivered to an external customer (and delivered itself, per Elluswamy); Cybercab EPA combined 176 MPGe (Musk says 200 MPGe might be possible); Musk targets volume solar production within 12 months."],
+  ["SpaceX Key voices","-","+6 posts","Starship Flight 16 first full orbital rocket recovery (ship + booster) and 24 Starlink V3 deployed; Starlink near-gigabit speeds starting 2027 (Nicolls); 3 Starship flights beat all non-Falcon rockets in payload to orbit; 3.6T looped Grok training in ~20 days on 220k GB300s (Musk); Grok Bot break-even or train-on-data unit-economics rule."],
+  ["Nvidia Key voices","-","+2 posts","Jensen Huang’s first full interview since returning as CEO (open models, American AI leadership, compliance safeguards); Bryan Catanzaro confirms N4Ultra in pretraining under OpenMDW."],
+  ["Model totals","-","Unchanged","Added Starship Flight 16 to SpaceX sources; no starter sliders changed. Possible moves noted on cards: shipProg/shipP after full Starship recovery, arpuChg/avG1 for 2027 gigabit Starlink, subs_g1/api_g1 if Grok 4.8/3.6T lifts paid adoption, enG1 if Tesla confirms solar capex/ramp."]
+ ]},
  {v:"v6.21",date:"19 Dec 2026",title:"Key voices weekly refresh",rows:[
   ["Tesla Key voices","-","+3 posts","EU countries voted to approve Tesla supervised FSD across Europe; Megafactory California hit 30,000 Megapack 2 XL (>117 GWh in 4 yrs); Musk on Cybercab cost/mile and AI4 robotaxi capability."],
   ["SpaceX Key voices","-","+5 posts","Grok roadmap (4.8 next week, 4.9 in 3–4 weeks, 3.6T training Dec 24); Booster 24 mounted on Pad 39A in Florida; Starlink Mini 2 shipping (Nicolls); Musk on AI-agent bandwidth demand for Starlink and >80% growth target."],
