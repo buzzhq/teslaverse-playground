@@ -1,5 +1,11 @@
 // Version history: old vs new values and why. Newest first. Add an entry whenever data or the model changes.
 window.TV_CHANGES=[
+ {v:"v6.23",date:"2 Jan 2027",title:"Key voices weekly refresh (2 Jan 2027)",rows:[
+  ["Tesla Key voices","-","+3 posts","Elluswamy on Optimus 3 (industrial work first, then homes); Giga Shanghai produced its 1 millionth vehicle of 2026; Musk promotes FSD V15.2 with Grok voice control."],
+  ["SpaceX Key voices","-","+6 posts","Grok 5 early beta launched; 3.6T looped model 35% through training (31 Dec); Grok Bot opened to more merchant websites; Lunarlink announced as in development; additional SpaceX share transfers for children; improved training compute power usage."],
+  ["Nvidia Key voices","-","+0 posts","No substantive new posts from the tracked Nvidia accounts; recent posts were CES promotions, a general interview and a regional meeting."],
+  ["Model totals","-","Unchanged","No starter sliders changed. Possible moves noted on cards: opBase/opBull for Optimus deployments, carG1 after official 2026 deliveries, fsdG1, subs_g1/api_g1 after Grok 5, agents_p for Grok Bot merchants, shared_c for training efficiency. Q4 2026 delivery numbers not added: no official release found."]
+ ]},
  {v:"v6.22",date:"26 Dec 2026",title:"Key voices weekly refresh",rows:[
   ["Tesla Key voices","-","+3 posts","First Cybercab delivered to an external customer (and delivered itself, per Elluswamy); Cybercab EPA combined 176 MPGe (Musk says 200 MPGe might be possible); Musk targets volume solar production within 12 months."],
   ["SpaceX Key voices","-","+6 posts","Starship Flight 16 first full orbital rocket recovery (ship + booster) and 24 Starlink V3 deployed; Starlink near-gigabit speeds starting 2027 (Nicolls); 3 Starship flights beat all non-Falcon rockets in payload to orbit; 3.6T looped Grok training in ~20 days on 220k GB300s (Musk); Grok Bot break-even or train-on-data unit-economics rule."],
